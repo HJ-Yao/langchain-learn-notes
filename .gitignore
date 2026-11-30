@@ -1,0 +1,86 @@
+# ========== Python 通用 ==========
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# 虚拟环境
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# pytest & coverage
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# jupyter
+.ipynb_checkpoints/
+*.ipynb
+jupyter-runtime/
+
+# ========== 密钥 & 环境变量 ==========
+.env
+.env.local
+.env.dev
+.env.prod
+.env.*
+!.env.example
+
+# ========== LLM / LangChain / LangGraph 专属 ==========
+.langgraph_api/
+langsmith.db
+langsmith.log
+
+# 向量数据库缓存
+chroma_db/
+faiss_index/
+qdrant_storage/
+milvus_data/
+*.sqlite
+*.db
+
+# 本地文档、临时文件
+tmp/
+temp/
+cache/
+.cache/
+
+# ========== IDE 编辑器 ==========
+# VSCode
+.vscode/
+.vs/
+*.code-workspace
+# PyCharm / JetBrains
+.idea/
+*.iml
+out/
+# vim
+*.swp
+*.swo
+
+# ========== 系统文件 ==========
+.DS_Store
+Thumbs.db
+desktop.ini
